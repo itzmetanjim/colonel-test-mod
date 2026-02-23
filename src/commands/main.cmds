@@ -1,0 +1,4 @@
+~import org.tanjim.colonel_test_mod.CTMCommands
+greet |> CTMCommands.greet
+addnum <a:Integer> <b:Integer> |> CTMCommands.addNumbers
+domath <a:Integer> [operator in ["+", "-", "*", "/"]] <b:Integer> |> CTMCommands.doMath
